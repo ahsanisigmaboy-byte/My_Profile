@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ahsani Taqwim Baiquni — Portfolio</title>
+  <meta name="description" content="Portfolio pribadi Ahsani Taqwim Baiquni, pelajar dari Bandung yang sedang menekuni Web Development." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,600&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="ambient" aria-hidden="true">
+    <div class="aurora aurora-gold"></div>
+    <div class="aurora aurora-sapphire"></div>
+    <div class="grain"></div>
+  </div>
+
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo" data-scroll>Ahsani<span class="dot">.</span></a>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Navigasi utama">
+        <a href="#home" class="nav-link" data-link data-scroll>Home</a>
+        <a href="#about" class="nav-link" data-link data-scroll>About</a>
+        <a href="#skills" class="nav-link" data-link data-scroll>Skills</a>
+        <a href="#projects" class="nav-link" data-link data-scroll>Projects</a>
+        <a href="#contact" class="nav-link" data-link data-scroll>Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Ganti mode terang/gelap" title="Ganti tema">
+          <svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <circle cx="12" cy="12" r="4.2"/>
+            <path d="M12 2.5v2.4M12 19.1v2.4M4.6 4.6l1.7 1.7M17.7 17.7l1.7 1.7M2.5 12h2.4M19.1 12h2.4M4.6 19.4l1.7-1.7M17.7 6.3l1.7-1.7"/>
+          </svg>
+          <svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20.5 14.4A8.5 8.5 0 1 1 9.6 3.5a7 7 0 0 0 10.9 10.9Z"/>
+          </svg>
+        </button>
+
+        <button class="hamburger" id="hamburger" aria-label="Buka menu" aria-expanded="false" aria-controls="mobileMenu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <nav class="mobile-menu-links" aria-label="Navigasi mobile">
+      <a href="#home" data-link data-scroll><span>01</span>Home</a>
+      <a href="#about" data-link data-scroll><span>02</span>About</a>
+      <a href="#skills" data-link data-scroll><span>03</span>Skills</a>
+      <a href="#projects" data-link data-scroll><span>04</span>Projects</a>
+      <a href="#contact" data-link data-scroll><span>05</span>Contact</a>
+    </nav>
+    <div class="mobile-menu-footer">
+      <p>Terhubung dengan saya</p>
+      <div class="mobile-menu-socials">
+        <a href="https://wa.me/6281297765276" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="mailto:Ahsasi.sigmaboy@gmail.com">Gmail</a>
+        <a href="https://instagram.com/ahsani.taqwim7" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+  </div>
+  <div class="mobile-menu-backdrop" id="mobileMenuBackdrop"></div>
+
+  <main>
+    <section id="home" class="hero section">
+      <div class="hero-container">
+        <div class="hero-content">
+          <p class="eyebrow hero-anim" style="--d:0">PELAJAR &amp; WEB DEVELOPER · BANDUNG, INDONESIA</p>
+
+          <h1 class="hero-title hero-anim" style="--d:1">
+            Halo, saya
+            <span class="shine-text">Ahsani Taqwim<br>Baiquni</span>
+          </h1>
+
+          <p class="hero-desc hero-anim" style="--d:2">
+            Seorang <strong>Pelajar</strong> yang sedang menekuni dunia Web Development —
+            senang membangun website yang rapi, modern, dan terasa profesional.
+          </p>
+
+          <div class="hero-meta hero-anim" style="--d:3">
+            <span class="meta-chip">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.1-7-11.2A7 7 0 0 1 19 9.8C19 14.9 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.4"/></svg>
+              Bandung, Indonesia
+            </span>
+            <span class="meta-chip">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 9 12 4 2 9l10 5 10-5Z"/><path d="M6 11.5V16c0 1.4 2.7 3 6 3s6-1.6 6-3v-4.5"/></svg>
+              Pelajar
+            </span>
+            <span class="meta-chip">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M13.5 6.5l-3 11"/></svg>
+              Web Development
+            </span>
+          </div>
+
+          <div class="hero-actions hero-anim" style="--d:4">
+            <a href="#contact" class="btn btn-primary" data-scroll>
+              Hubungi Saya
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a href="https://ahsani.ghostbird.id/" target="_blank" rel="noopener" class="btn btn-outline">
+              Lihat Project
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17 17 7M9 7h8v8"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual hero-anim" style="--d:2">
+          <div class="photo-frame">
+            <div class="photo-ring" aria-hidden="true"></div>
+            <img src="foto-gw.png" alt="Foto Ahsani Taqwim Baiquni" class="hero-photo">
+          </div>
+
+          <div class="floating-badge badge-top">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m18 16 4-2-10-5L2 14l10 5 6-3v3M6 12.8V17c0 1 1.8 2.2 4.5 2.7"/></svg>
+            Pelajar
+          </div>
+          <div class="floating-badge badge-bottom">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M13.5 6.5l-3 11"/></svg>
+            Web Dev
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-cue" data-scroll aria-label="Gulir ke bawah">
+        <span></span>
+        Scroll
+      </a>
+    </section>
+
+    <section id="about" class="about section">
+      <div class="section-container about-grid">
+        <div class="about-text reveal">
+          <p class="eyebrow">/ Tentang Saya</p>
+          <h2 class="section-title">Sedang belajar,<br>tapi serius menekuninya.</h2>
+          <p class="section-desc">
+            Saya Ahsani Taqwim Baiquni, seorang pelajar asal Bandung yang sedang menempuh
+            perjalanan belajar di dunia <em>web development</em>. Dengan rasa ingin tahu yang tinggi,
+            saya terus mengasah kemampuan menulis kode yang rapi, merancang tampilan yang elegan,
+            dan memahami cara sebuah website bekerja dari struktur hingga interaksinya.
+          </p>
+          <p class="section-desc">
+            Meski masih dalam tahap belajar, saya berkomitmen untuk terus berkembang dan
+            menghasilkan karya yang rapi, fungsional, serta terasa profesional — bukan sekadar
+            latihan, tapi sesuatu yang benar-benar bisa dipakai.
+          </p>
+        </div>
+
+        <div class="about-facts reveal">
+          <div class="fact-card">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.1-7-11.2A7 7 0 0 1 19 9.8C19 14.9 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.4"/></svg>
+            <h3>Lokasi</h3>
+            <p>Bandung, Indonesia</p>
+          </div>
+          <div class="fact-card">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 9 12 4 2 9l10 5 10-5Z"/><path d="M6 11.5V16c0 1.4 2.7 3 6 3s6-1.6 6-3v-4.5"/></svg>
+            <h3>Status</h3>
+            <p>Pelajar</p>
+          </div>
+          <div class="fact-card">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M13.5 6.5l-3 11"/></svg>
+            <h3>Fokus</h3>
+            <p>Front-End Dev</p>
+          </div>
+          <div class="fact-card">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2 2 7l10 5 10-5-10-5Z"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+            <h3>Tools</h3>
+            <p>VS Code &amp; GitHub</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="skills section">
+      <div class="section-container">
+        <div class="section-head reveal">
+          <p class="eyebrow">/ Keahlian</p>
+          <h2 class="section-title">Tools &amp; Teknologi<br>yang Saya Gunakan</h2>
+          <p class="section-desc">Beberapa hal yang sedang saya pelajari dan gunakan sehari-hari untuk membangun website.</p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card reveal">
+            <div class="skill-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 8-4 4 4 4M15 8l4 4-4 4"/></svg>
+            </div>
+            <h3>HTML</h3>
+            <p>Menyusun struktur &amp; konten halaman web.</p>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="13.5" cy="6.5" r="1.6"/><path d="M4 20c2-4 4-11 9-14M8.5 15.5a4 4 0 1 0 7 3.3"/></svg>
+            </div>
+            <h3>CSS</h3>
+            <p>Merancang tampilan yang rapi dan estetik.</p>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4H6a2 2 0 0 0-2 2v3a2 2 0 0 1-2 2 2 2 0 0 1 2 2v3a2 2 0 0 0 2 2h2M16 4h2a2 2 0 0 1 2 2v3a2 2 0 0 0 2 2 2 2 0 0 0-2 2v3a2 2 0 0 1-2 2h-2"/></svg>
+            </div>
+            <h3>JavaScript</h3>
+            <p>Menghidupkan interaksi pada website.</p>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="13" rx="1.6"/><path d="M8 21h8M12 17.5V21"/></svg>
+            </div>
+            <h3>VS Code</h3>
+            <p>Code editor andalan untuk menulis program.</p>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="7" cy="6" r="2.2"/><circle cx="7" cy="18" r="2.2"/><circle cx="17" cy="12" r="2.2"/><path d="M7 8.2V15.8M9 12h6M9.2 7.2 15 11"/></svg>
+            </div>
+            <h3>GitHub</h3>
+            <p>Menyimpan &amp; mengelola versi project.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="projects section">
+      <div class="section-container">
+        <div class="section-head reveal">
+          <p class="eyebrow">/ Portfolio</p>
+          <h2 class="section-title">Project yang Pernah<br>Saya Kerjakan</h2>
+          <p class="section-desc">Beberapa contoh project yang saya buat untuk mengasah kemampuan front-end development.</p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card reveal" data-tilt>
+            <div class="project-thumb project-thumb-1">
+              <span class="project-mono">01</span>
+            </div>
+            <div class="project-body">
+              <h3>Landing Page UMKM</h3>
+              <p>Landing page untuk membantu UMKM memperkenalkan produk dan layanan secara online dengan tampilan yang menarik dan mudah diakses.</p>
+              <div class="project-tags">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span>
+              </div>
+              <a href="https://ladanglima.com/" target="_blank" rel="noopener" class="project-link">
+                Lihat Selengkapnya
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-tilt>
+            <div class="project-thumb project-thumb-2">
+              <span class="project-mono">02</span>
+            </div>
+            <div class="project-body">
+              <h3>Portfolio Pribadi</h3>
+              <p>Website portfolio personal untuk menampilkan profil, keahlian, dan project dengan desain modern, elegan, dan responsive.</p>
+              <div class="project-tags">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span>
+              </div>
+              <a href="https://ahsani.ghostbird.id/" target="_blank" rel="noopener" class="project-link">
+                Lihat Selengkapnya
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-tilt>
+            <div class="project-thumb project-thumb-3">
+              <span class="project-mono">03</span>
+            </div>
+            <div class="project-body">
+              <h3>Website Company Profile</h3>
+              <p>Website profil perusahaan yang informatif dan profesional untuk membangun citra bisnis di dunia digital.</p>
+              <div class="project-tags">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span>
+              </div>
+              <a href="https://ahsani.ghostbird.id/" target="_blank" rel="noopener" class="project-link">
+                Lihat Selengkapnya
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact section">
+      <div class="section-container">
+        <div class="section-head reveal">
+          <p class="eyebrow">/ Kontak</p>
+          <h2 class="section-title">Mari Terhubung</h2>
+          <p class="section-desc">Tertarik untuk berdiskusi, kolaborasi, atau sekadar menyapa? Jangan ragu untuk menghubungi saya.</p>
+        </div>
+
+        <div class="contact-grid">
+          <a href="https://wa.me/6281297765276" target="_blank" rel="noopener" class="contact-card reveal">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3.5 20.5 5 16A8.5 8.5 0 1 1 8.4 19l-4.9 1.5Z"/><path d="M8.5 9.3c0 3.7 3 6.7 6.7 6.7.6 0 1-.5.9-1.1l-.3-1.2a1 1 0 0 0-1-.7l-1.5.2a5.3 5.3 0 0 1-3-3l.3-1.5a1 1 0 0 0-.6-1L8.8 7.4a1 1 0 0 0-1.1.9c0 .3 0 .7-.2 1Z" fill="currentColor" stroke="none"/></svg>
+            </div>
+            <h3>WhatsApp</h3>
+            <p>+62 812-9776-5276</p>
+            <span class="contact-cta">Kirim pesan
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </span>
+          </a>
+
+          <a href="mailto:Ahsasi.sigmaboy@gmail.com" class="contact-card reveal">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 6.5 8 6.2 8-6.2"/></svg>
+            </div>
+            <h3>Gmail</h3>
+            <p>Ahsasi.sigmaboy@gmail.com</p>
+            <span class="contact-cta">Kirim email
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </span>
+          </a>
+
+          <a href="https://instagram.com/ahsani.taqwim7" target="_blank" rel="noopener" class="contact-card reveal">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5"/><circle cx="12" cy="12" r="3.8"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg>
+            </div>
+            <h3>Instagram</h3>
+            <p>@ahsani.taqwim7</p>
+            <span class="contact-cta">Kunjungi profil
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-container">
+      <a href="#home" class="nav-logo" data-scroll>Ahsani<span class="dot">.</span></a>
+      <nav class="footer-links" aria-label="Navigasi footer">
+        <a href="#home" data-scroll>Home</a>
+        <a href="#about" data-scroll>About</a>
+        <a href="#skills" data-scroll>Skills</a>
+        <a href="#projects" data-scroll>Projects</a>
+        <a href="#contact" data-scroll>Contact</a>
+      </nav>
+    </div>
+    <div class="footer-divider"></div>
+    <p class="footer-copy">© <span id="year"></span> Ahsani Taqwim Baiquni. Dibuat dengan ❤ di Bandung.</p>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Kembali ke atas">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
